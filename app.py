@@ -82,14 +82,12 @@ st.markdown(
 )
 
 st.markdown(
-    '<div class="hero">看懂網路的語言。</div>',
+    "<div class=\"hero\">WHAT THE WORD?</div>",
     unsafe_allow_html=True
 )
 
 st.markdown(
-    '<div class="hero-subtitle">'
-    'Decode the language of the Internet.'
-    '</div>',
+    "<div class=\"hero-subtitle\">你在工啥毀？</div>",
     unsafe_allow_html=True
 )
 
